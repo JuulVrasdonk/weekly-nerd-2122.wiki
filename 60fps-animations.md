@@ -1,0 +1,1 @@
+Artikeltje over 60fps animaties. Hoe maak je ze? Wat zijn de nadelen? Progressive enhancement? 
