@@ -135,7 +135,59 @@ function initBuffers(gl) {
 ```
 
 **Congratulations you drew this square!**
+![just a square](https://github.com/JuulVrasdonk/weekly-nerd-2122/blob/master/square.png)
 
+Now let's do it the Three.js way
 
+Install Three:
 
+```node
+npm i three
+```
 
+Create a scene: 
+
+```JS
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera( 75, window.innerWidth / window.innerHeight, 0.1, 1000 );
+
+const renderer = new THREE.WebGLRenderer();
+renderer.setSize( window.innerWidth, window.innerHeight );
+document.body.appendChild( renderer.domElement );
+```
+
+Create the shape:
+
+```JS
+const geometry = new THREE.BoxGeometry( 1, 1, 1 );
+const material = new THREE.MeshBasicMaterial( { color: 0x00ff00 } );
+const cube = new THREE.Mesh( geometry, material );
+scene.add( cube );
+
+camera.position.z = 5;
+``` 
+
+Render the scene: 
+
+```JS
+function animate() {
+	requestAnimationFrame( animate );
+	renderer.render( scene, camera );
+}
+animate();
+```
+
+**That's it!**
+The animate function at the end also made it super easy to animate the cube. 
+
+I hope you understand the true power of Three.js now. WebGL is an insane web api. But it's way to hard to use. Three.js is our middleman in this situation. Our best friend.🙂
+
+## Sources: 
+
+### Theory: 
+[MDN](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/)
+[Threejs-journey](https://threejs-journey.com)
+
+### Code
+[Three.js](https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene)
+[MDN](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Adding_2D_content_to_a_WebGL_context)
