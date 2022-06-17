@@ -1,6 +1,6 @@
 # The magical world of Webgl🔮
 In this article I'm going to let you meet Webgl, the coolest thing on the web (that's a fact).
-We're going to look at it's basics and even write some code. So let's dive🤿 in!
+We're going to look at it's basics. So let's dive🤿 in!
 
 ## What is Webgl? 
 [MDN](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API) says: 
