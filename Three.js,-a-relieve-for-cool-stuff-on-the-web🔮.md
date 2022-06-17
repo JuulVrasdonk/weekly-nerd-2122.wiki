@@ -185,9 +185,9 @@ I hope you understand the true power of Three.js now. WebGL is an insane web api
 ## Sources: 
 
 ### Theory: 
-[MDN](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/)
+[MDN](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/),
 [Threejs-journey](https://threejs-journey.com)
 
 ### Code
-[Three.js](https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene)
+[Three.js](https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene),
 [MDN](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Adding_2D_content_to_a_WebGL_context)
