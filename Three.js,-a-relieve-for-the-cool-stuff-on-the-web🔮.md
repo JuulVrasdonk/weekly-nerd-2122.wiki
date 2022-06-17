@@ -1,4 +1,4 @@
-# The magical world of Webgl🔮
+# Three.js, a relieve for the cool stuff on the web🔮
 In this article I'm going to let you meet Webgl, the coolest thing on the web (that's a fact).
 We're going to look at it's basics. So let's dive🤿 in!
 
