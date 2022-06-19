@@ -1,0 +1,1 @@
+![aantekeningen](https://github.com/JuulVrasdonk/weekly-nerd-2122/blob/master/Weekly-Nerd-aantekeningen%20.jpg) 
