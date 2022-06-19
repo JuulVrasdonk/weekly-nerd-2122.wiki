@@ -1,1 +1,0 @@
-Wat zijn de voordelen van Typescript? Is het beter dan Vanilla? Wat zijn de grootste verschillen? 
