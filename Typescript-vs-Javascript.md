@@ -55,6 +55,6 @@ I don't know if these are real disadvantages of Typescript. But they're certainl
 
 
 ## Sources
-[What Is TypeScript? Pros and Cons of TypeScript vs. JavaScript](https://www.stxnext.com/blog/typescript-pros-cons-javascript/)
-[TypeScript - The Basics](https://www.youtube.com/watch?v=ahCwqrYpIuM&t=230s)
+[What Is TypeScript? Pros and Cons of TypeScript vs. JavaScript](https://www.stxnext.com/blog/typescript-pros-cons-javascript/),
+[TypeScript - The Basics](https://www.youtube.com/watch?v=ahCwqrYpIuM&t=230s),
 [Typescript docs](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
